@@ -18,7 +18,7 @@ Nesta primeira fase, foquei na organização e estruturação do projeto:
 * **GitHub:** Onde estou fazendo todo o controle de versão do meu trabalho.
 
 ## 📈 Próximos Passos
-Pretendo continuar refinando o design para torná-lo totalmente responsivo e, nos próximos marcos, avançar conforme os requisitos da disciplina.
+Pretendo continuar refinando o design para torná-lo totalmente responsivo e, nos próximos , avançar conforme os requisitos da disciplina.
 
 ---
 **Desenvolvido por:** [Evandro Lima da Silva](https://github.com/evandrolima-commits)  
